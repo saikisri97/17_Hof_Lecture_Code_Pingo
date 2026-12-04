@@ -1,0 +1,6 @@
+Day,Planned_Picks,Allocated_Picking_Hours,Assigned_Picker_Start,Picking_Deadline,Qualified_Picker_Available_From,Qualified_Picker_Available_Until,Packing_And_Staging_Minutes,Carrier_Collection,Maximum_Approved_Deferral_Picks
+Monday,280,2,10:00,12:00,09:00,12:00,45,13:00,0
+Tuesday,300,2,10:00,12:00,09:00,12:00,45,13:00,0
+Wednesday,520,2,10:00,12:00,09:00,12:00,45,13:00,100
+Thursday,340,2,10:00,12:00,09:00,12:00,45,13:00,0
+Friday,260,2,10:00,12:00,09:00,12:00,45,13:00,0
