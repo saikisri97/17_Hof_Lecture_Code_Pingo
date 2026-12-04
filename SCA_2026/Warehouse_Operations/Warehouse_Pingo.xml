@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Warehouse 1</text>
+    </name>
+    <questiontext>
+      <text>Where does WO000001 spend the most elapsed time?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="0">
+      <text>Before picking</text>
+    </answer>
+    <answer fraction="0">
+      <text>During picking</text>
+    </answer>
+    <answer fraction="100">
+      <text>After picking</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Warehouse 2</text>
+    </name>
+    <questiontext>
+      <text>Which day has more picks?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100">
+      <text>1 January</text>
+    </answer>
+    <answer fraction="0">
+      <text>2 January</text>
+    </answer>
+    <answer fraction="0">
+      <text>They are equal</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Warehouse 3</text>
+    </name>
+    <questiontext>
+      <text>What capacity follows from 2 hours, 200 picks per active hour and 85% loading?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="0">
+      <text>400 picks</text>
+    </answer>
+    <answer fraction="100">
+      <text>340 picks</text>
+    </answer>
+    <answer fraction="0">
+      <text>170 picks</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Warehouse 4</text>
+    </name>
+    <questiontext>
+      <text>At 400 picks, how much additional scheduled time does the example require?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100">
+      <text>About 21 minutes</text>
+    </answer>
+    <answer fraction="0">
+      <text>About 60 minutes</text>
+    </answer>
+    <answer fraction="0">
+      <text>About 120 minutes</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Warehouse 5</text>
+    </name>
+    <questiontext>
+      <text>At 460 picks, do 3 allocated hours cover the modeled work?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="0">
+      <text>No, because capacity is 400</text>
+    </answer>
+    <answer fraction="100">
+      <text>Yes, capacity is 510</text>
+    </answer>
+    <answer fraction="0">
+      <text>Yes, capacity is 600</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Warehouse 6</text>
+    </name>
+    <questiontext>
+      <text>Which record best separates packing time from dispatch waiting?</text>
+    </questiontext>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="0">
+      <text>Daily headcount</text>
+    </answer>
+    <answer fraction="0">
+      <text>Picks per order</text>
+    </answer>
+    <answer fraction="100">
+      <text>Packing completion time</text>
+    </answer>
+  </question>
+</quiz>

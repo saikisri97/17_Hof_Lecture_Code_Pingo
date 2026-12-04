@@ -1,0 +1,1 @@
+All four notebooks executed in fresh local kernels. Student edits execute in the corresponding solutions. Independent capacity checks passed. Quiz XML has six single-answer questions. Colab live publication and Pingo portal import remain pending.
