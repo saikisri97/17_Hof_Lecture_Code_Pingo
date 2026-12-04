@@ -2,116 +2,432 @@
 <quiz>
   <question type="multichoice">
     <name>
-      <text>Warehouse 1</text>
+      <text>Q1. Guided Task 1. Order cycle</text>
     </name>
-    <questiontext>
-      <text>Where does WO000001 spend the most elapsed time?</text>
+    <questiontext format="moodle_auto_format">
+      <text>Guided Task 1
+
+Compare WO000001 with WO000002. Which conclusion follows from their recorded stage durations?</text>
     </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>WO000001 spends 20.24 minutes after picking and WO000002 spends 35.44. Those are their longest intervals. Extra event records are needed to explain the causes.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
-    <answer fraction="0">
-      <text>Before picking</text>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Picking is the longest interval for both orders.</text>
+      <feedback format="moodle_auto_format">
+        <text>WO000001 spends 20.24 minutes after picking and WO000002 spends 35.44. Those are their longest intervals. Extra event records are needed to explain the causes.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>During picking</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Time before picking explains the largest part of both orders.</text>
+      <feedback format="moodle_auto_format">
+        <text>WO000001 spends 20.24 minutes after picking and WO000002 spends 35.44. Those are their longest intervals. Extra event records are needed to explain the causes.</text>
+      </feedback>
     </answer>
-    <answer fraction="100">
-      <text>After picking</text>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Time after picking is the longest interval for both orders.</text>
+      <feedback format="moodle_auto_format">
+        <text>WO000001 spends 20.24 minutes after picking and WO000002 spends 35.44. Those are their longest intervals. Extra event records are needed to explain the causes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The timestamps prove that insufficient picking labor caused both delays.</text>
+      <feedback format="moodle_auto_format">
+        <text>WO000001 spends 20.24 minutes after picking and WO000002 spends 35.44. Those are their longest intervals. Extra event records are needed to explain the causes.</text>
+      </feedback>
     </answer>
   </question>
   <question type="multichoice">
     <name>
-      <text>Warehouse 2</text>
+      <text>Q2. Guided Task 2. Daily workload</text>
     </name>
-    <questiontext>
-      <text>Which day has more picks?</text>
+    <questiontext format="moodle_auto_format">
+      <text>Guided Task 2
+
+Compare 1 January (10 orders, 296 picks) with 2 January (17 orders, 198 picks). Which statement is supported?</text>
     </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Order count rises from 10 to 17, while picks fall from 296 to 198. Picking workload cannot be inferred from order count alone.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
-    <answer fraction="100">
-      <text>1 January</text>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2 January has more orders, while 1 January has more picks.</text>
+      <feedback format="moodle_auto_format">
+        <text>Order count rises from 10 to 17, while picks fall from 296 to 198. Picking workload cannot be inferred from order count alone.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>2 January</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>2 January has more orders and more picks.</text>
+      <feedback format="moodle_auto_format">
+        <text>Order count rises from 10 to 17, while picks fall from 296 to 198. Picking workload cannot be inferred from order count alone.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>They are equal</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>1 January has more orders, while 2 January has more picks.</text>
+      <feedback format="moodle_auto_format">
+        <text>Order count rises from 10 to 17, while picks fall from 296 to 198. Picking workload cannot be inferred from order count alone.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The order count establishes that 2 January needs more picking labor.</text>
+      <feedback format="moodle_auto_format">
+        <text>Order count rises from 10 to 17, while picks fall from 296 to 198. Picking workload cannot be inferred from order count alone.</text>
+      </feedback>
     </answer>
   </question>
   <question type="multichoice">
     <name>
-      <text>Warehouse 3</text>
+      <text>Q3. Guided Task 3. Slow orders</text>
     </name>
-    <questiontext>
-      <text>What capacity follows from 2 hours, 200 picks per active hour and 85% loading?</text>
+    <questiontext format="moodle_auto_format">
+      <text>Guided Task 3
+
+For complete stage records in the slowest tenth of orders by total cycle, mean times are 21.79 minutes before picking, 4.29 during picking and 41.64 after picking. Which investigation follows most directly?</text>
     </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Time after picking is the largest mean interval. Packing and collection records can help separate possible explanations. No promised customer arrival time is supplied.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
-    <answer fraction="0">
-      <text>400 picks</text>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Add picking labor because the picking interval is the largest.</text>
+      <feedback format="moodle_auto_format">
+        <text>Time after picking is the largest mean interval. Packing and collection records can help separate possible explanations. No promised customer arrival time is supplied.</text>
+      </feedback>
     </answer>
-    <answer fraction="100">
-      <text>340 picks</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Investigate the order-release queue because it is the longest interval.</text>
+      <feedback format="moodle_auto_format">
+        <text>Time after picking is the largest mean interval. Packing and collection records can help separate possible explanations. No promised customer arrival time is supplied.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>170 picks</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Treat the longest interval as proof of late customer delivery.</text>
+      <feedback format="moodle_auto_format">
+        <text>Time after picking is the largest mean interval. Packing and collection records can help separate possible explanations. No promised customer arrival time is supplied.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Inspect packing completion and carrier collection records to explain time after picking.</text>
+      <feedback format="moodle_auto_format">
+        <text>Time after picking is the largest mean interval. Packing and collection records can help separate possible explanations. No promised customer arrival time is supplied.</text>
+      </feedback>
     </answer>
   </question>
   <question type="multichoice">
     <name>
-      <text>Warehouse 4</text>
+      <text>Q4. Guided Task 4. More picks</text>
     </name>
-    <questiontext>
-      <text>At 400 picks, how much additional scheduled time does the example require?</text>
+    <questiontext format="moodle_auto_format">
+      <text>Guided Task 4
+
+Planned picks rise from 400 to 460. Rate stays at 200 picks per active hour, loading at 85%, and allocated time at 2 hours. How does additional scheduled time change?</text>
     </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Capacity is 340 picks. Required time is picks divided by 170 picks per scheduled hour. The gaps above two hours are 21.18 and 42.35 minutes.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
-    <answer fraction="100">
-      <text>About 21 minutes</text>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>It stays at approximately 21.18 minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Capacity is 340 picks. Required time is picks divided by 170 picks per scheduled hour. The gaps above two hours are 21.18 and 42.35 minutes.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>About 60 minutes</text>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>It rises from approximately 21.18 to 42.35 minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Capacity is 340 picks. Required time is picks divided by 170 picks per scheduled hour. The gaps above two hours are 21.18 and 42.35 minutes.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>About 120 minutes</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>It rises from approximately 21.18 to 24.35 minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Capacity is 340 picks. Required time is picks divided by 170 picks per scheduled hour. The gaps above two hours are 21.18 and 42.35 minutes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>It falls from approximately 42.35 to 21.18 minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Capacity is 340 picks. Required time is picks divided by 170 picks per scheduled hour. The gaps above two hours are 21.18 and 42.35 minutes.</text>
+      </feedback>
     </answer>
   </question>
   <question type="multichoice">
     <name>
-      <text>Warehouse 5</text>
+      <text>Q5. Guided Task 5. More scheduled time</text>
     </name>
-    <questiontext>
-      <text>At 460 picks, do 3 allocated hours cover the modeled work?</text>
+    <questiontext format="moodle_auto_format">
+      <text>Guided Task 5
+
+Workload stays at 460 picks while allocated time increases from 2 to 3 hours. Rate is 200 picks per active hour and loading is 85%. What follows?</text>
     </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Three scheduled hours provide 3 × 200 × 0.85 = 510 picks of capacity. The 460-pick requirement fits; later warehouse and transport activities still need checking.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
-    <answer fraction="0">
-      <text>No, because capacity is 400</text>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Three hours provide capacity for 340 picks, so extra time is still needed.</text>
+      <feedback format="moodle_auto_format">
+        <text>Three scheduled hours provide 3 × 200 × 0.85 = 510 picks of capacity. The 460-pick requirement fits; later warehouse and transport activities still need checking.</text>
+      </feedback>
     </answer>
-    <answer fraction="100">
-      <text>Yes, capacity is 510</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Three hours provide capacity for 600 picks, after applying the loading factor.</text>
+      <feedback format="moodle_auto_format">
+        <text>Three scheduled hours provide 3 × 200 × 0.85 = 510 picks of capacity. The 460-pick requirement fits; later warehouse and transport activities still need checking.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>Yes, capacity is 600</text>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Three hours provide capacity for 510 picks and cover the modeled workload.</text>
+      <feedback format="moodle_auto_format">
+        <text>Three scheduled hours provide 3 × 200 × 0.85 = 510 picks of capacity. The 460-pick requirement fits; later warehouse and transport activities still need checking.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Three hours guarantee that the customer receives the order on time.</text>
+      <feedback format="moodle_auto_format">
+        <text>Three scheduled hours provide 3 × 200 × 0.85 = 510 picks of capacity. The 460-pick requirement fits; later warehouse and transport activities still need checking.</text>
+      </feedback>
     </answer>
   </question>
   <question type="multichoice">
     <name>
-      <text>Warehouse 6</text>
+      <text>Q6. Challenge Task 1. Baseline plan</text>
     </name>
-    <questiontext>
-      <text>Which record best separates packing time from dispatch waiting?</text>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 1
+
+The dispatch plan has Monday 280, Tuesday 300, Wednesday 520, Thursday 240 and Friday 260 picks. Each day has 2 allocated hours at 200 picks per active hour and 85% loading. Which day requires additional scheduled time?</text>
     </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Each day has capacity for 340 picks. Only Wednesday exceeds capacity. Its required 183.53 minutes exceed the 120-minute allocation by 63.53 minutes.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
-    <answer fraction="0">
-      <text>Daily headcount</text>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Tuesday, requiring approximately 14.12 additional minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Each day has capacity for 340 picks. Only Wednesday exceeds capacity. Its required 183.53 minutes exceed the 120-minute allocation by 63.53 minutes.</text>
+      </feedback>
     </answer>
-    <answer fraction="0">
-      <text>Picks per order</text>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Wednesday, requiring approximately 63.53 additional minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Each day has capacity for 340 picks. Only Wednesday exceeds capacity. Its required 183.53 minutes exceed the 120-minute allocation by 63.53 minutes.</text>
+      </feedback>
     </answer>
-    <answer fraction="100">
-      <text>Packing completion time</text>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Thursday, requiring approximately 35.29 additional minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Each day has capacity for 340 picks. Only Wednesday exceeds capacity. Its required 183.53 minutes exceed the 120-minute allocation by 63.53 minutes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Friday, requiring approximately 28.24 additional minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Each day has capacity for 340 picks. Only Wednesday exceeds capacity. Its required 183.53 minutes exceed the 120-minute allocation by 63.53 minutes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Q7. Challenge Task 2. Wednesday cover</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 2
+
+Wednesday receives 3 allocated hours for its original 520 picks, at rate 200 and 85% loading. Is the proposed assignment sufficient?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The proposed allocation supplies 510 picks of capacity. Required time remains 183.53 minutes, leaving a 3.53-minute gap above the proposed 180 minutes.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Yes, because three hours provide capacity for 600 picks.</text>
+      <feedback format="moodle_auto_format">
+        <text>The proposed allocation supplies 510 picks of capacity. Required time remains 183.53 minutes, leaving a 3.53-minute gap above the proposed 180 minutes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Yes, because rounding required hours to three makes the gap zero.</text>
+      <feedback format="moodle_auto_format">
+        <text>The proposed allocation supplies 510 picks of capacity. Required time remains 183.53 minutes, leaving a 3.53-minute gap above the proposed 180 minutes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>No, because Wednesday still requires approximately 63.53 extra minutes above three hours.</text>
+      <feedback format="moodle_auto_format">
+        <text>The proposed allocation supplies 510 picks of capacity. Required time remains 183.53 minutes, leaving a 3.53-minute gap above the proposed 180 minutes.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>No, because capacity is 510 picks, leaving approximately 3.53 extra minutes needed.</text>
+      <feedback format="moodle_auto_format">
+        <text>The proposed allocation supplies 510 picks of capacity. Required time remains 183.53 minutes, leaving a 3.53-minute gap above the proposed 180 minutes.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Q8. Challenge Task 3. Lower pick rate</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 3
+
+Thursday has 240 picks and 2 allocated hours. Rate falls from 200 to 180 picks per active hour, with loading fixed at 85%. What is the result at the lower rate?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Two hours at 180 picks per active hour and 85% loading provide 306 picks. The 240-pick workload needs 1.5686 scheduled hours and fits within two hours.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Capacity is 306 picks, so the additional scheduled time is zero.</text>
+      <feedback format="moodle_auto_format">
+        <text>Two hours at 180 picks per active hour and 85% loading provide 306 picks. The 240-pick workload needs 1.5686 scheduled hours and fits within two hours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Capacity is 240 picks, so the assignment uses all available capacity.</text>
+      <feedback format="moodle_auto_format">
+        <text>Two hours at 180 picks per active hour and 85% loading provide 306 picks. The 240-pick workload needs 1.5686 scheduled hours and fits within two hours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Capacity is 306 picks, so approximately 13.33 additional minutes are required.</text>
+      <feedback format="moodle_auto_format">
+        <text>Two hours at 180 picks per active hour and 85% loading provide 306 picks. The 240-pick workload needs 1.5686 scheduled hours and fits within two hours.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Capacity is 180 picks, so approximately 23.53 additional minutes are required.</text>
+      <feedback format="moodle_auto_format">
+        <text>Two hours at 180 picks per active hour and 85% loading provide 306 picks. The 240-pick workload needs 1.5686 scheduled hours and fits within two hours.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Q9. Challenge Task 4. Move work across days</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 4
+
+Move 100 picks from Wednesday to Thursday. Workloads change from 520 and 240 to 420 and 340 picks. Both days retain 2 hours, rate 200 and loading 85%. Which conclusion follows?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Thursday uses its 100 picks of spare capacity. Wednesday still needs 28.24 extra minutes. Combined extra time falls by 35.29 minutes. Confirm that the affected orders permit Thursday dispatch.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Both daily shortfalls become zero, so the transfer alone covers all work.</text>
+      <feedback format="moodle_auto_format">
+        <text>Thursday uses its 100 picks of spare capacity. Wednesday still needs 28.24 extra minutes. Combined extra time falls by 35.29 minutes. Confirm that the affected orders permit Thursday dispatch.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Thursday needs 35.29 extra minutes, so the combined shortfall stays at 63.53 minutes.</text>
+      <feedback format="moodle_auto_format">
+        <text>Thursday uses its 100 picks of spare capacity. Wednesday still needs 28.24 extra minutes. Combined extra time falls by 35.29 minutes. Confirm that the affected orders permit Thursday dispatch.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Wednesday needs 28.24 extra minutes and Thursday needs zero; the transfer requires permission for Thursday dispatch.</text>
+      <feedback format="moodle_auto_format">
+        <text>Thursday uses its 100 picks of spare capacity. Wednesday still needs 28.24 extra minutes. Combined extra time falls by 35.29 minutes. Confirm that the affected orders permit Thursday dispatch.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Wednesday needs zero extra minutes and Thursday needs 28.24; customer commitments do not affect the move.</text>
+      <feedback format="moodle_auto_format">
+        <text>Thursday uses its 100 picks of spare capacity. Wednesday still needs 28.24 extra minutes. Combined extra time falls by 35.29 minutes. Confirm that the affected orders permit Thursday dispatch.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Q10. Challenge Task 5. Recommendation</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 5
+
+For Wednesday’s original 520 picks, retain rate 200, 85% loading and the original 2-hour allocation. Which recommendation is supported by the Challenge calculation?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Required time is 183.53 minutes in total, equivalent to 63.53 minutes above the original assignment. Whole-minute cover needs 184 total minutes. Capacity alone does not establish a feasible assignment or on-time customer arrival.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Keep two hours, because 85% loading provides enough capacity for 520 picks.</text>
+      <feedback format="moodle_auto_format">
+        <text>Required time is 183.53 minutes in total, equivalent to 63.53 minutes above the original assignment. Whole-minute cover needs 184 total minutes. Capacity alone does not establish a feasible assignment or on-time customer arrival.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Plan at least 184 total scheduled picking minutes in whole-minute slots, then check staffing, dispatch and delivery commitments.</text>
+      <feedback format="moodle_auto_format">
+        <text>Required time is 183.53 minutes in total, equivalent to 63.53 minutes above the original assignment. Whole-minute cover needs 184 total minutes. Capacity alone does not establish a feasible assignment or on-time customer arrival.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Plan exactly three hours and promise customer delivery on time.</text>
+      <feedback format="moodle_auto_format">
+        <text>Required time is 183.53 minutes in total, equivalent to 63.53 minutes above the original assignment. Whole-minute cover needs 184 total minutes. Capacity alone does not establish a feasible assignment or on-time customer arrival.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Add 184 minutes to the existing two hours, then treat the dispatch deadline as verified.</text>
+      <feedback format="moodle_auto_format">
+        <text>Required time is 183.53 minutes in total, equivalent to 63.53 minutes above the original assignment. Whole-minute cover needs 184 total minutes. Capacity alone does not establish a feasible assignment or on-time customer arrival.</text>
+      </feedback>
     </answer>
   </question>
 </quiz>
