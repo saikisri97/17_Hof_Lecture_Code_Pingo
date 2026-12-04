@@ -1,9 +1,7 @@
-# Expanded Warehouse Challenge review
+# Warehouse Challenge
 
-The five published questions and numerical settings are preserved verbatim. This version adds an 85-order customer book and a richer five-day operating plan. All records are illustrative.
+Use the simplified five-day picking plan. The five questions and their numerical settings are preserved verbatim. The notebooks load the canonical dispatch CSV from SCA_2026/Warehouse_Operations on GitHub.
 
-Publish both notebooks and both CSVs together under SCA_2026/Warehouse_Operations/Challenge_Enhanced. Colab will then fetch data automatically from that folder. The notebooks also run with the two CSVs next to them locally.
+The notebook focuses on required time, allocation and the consequences of changing workload or picking rate. Customer commitments, stock-ready times, packing capacity and worker availability are checks for implementation; this dataset does not supply their values.
 
-Wednesday is deliberately constrained: the regular picker and stock become available at 09:00, with picking due at noon. Three hours leave a small shortage. The minimum-capacity recommendation therefore requires extra qualified help within the window. Five specifically approved orders can move to Thursday, which tests the service condition in question 4 without changing its wording.
-
-These added constraints change the operational explanation in the solutions while preserving every original capacity result. Review this version before distributing it.
+The canonical notebook location is SCA_2026/Warehouse_Operations. Matching notebook copies are also placed in Challenge_Enhanced so existing links to that folder can continue after the files are pushed. The earlier order-book dataset is outside the simplified exercise.
