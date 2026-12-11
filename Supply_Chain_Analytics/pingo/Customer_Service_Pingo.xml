@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>CX01 | Audit the cohort</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 1: Audit the cohort. Which denominator is needed to estimate the share of deliveries that failed?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Every delivery exposed to the failure must enter the denominator.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Tickets with a known outcome</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>All eligible deliveries</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Distinct support agents</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Customers who opened a ticket</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>CX02 | Rebuild the timeline</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 2: Rebuild the timeline. A ticket was reported at 12:50, answered at 13:13 and closed at 14:41. How long did the customer wait for the first reply?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Subtract report time from first response time.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>58 minutes</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>88 minutes</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>111 minutes</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>23 minutes</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>CX03 | Measure the recovery</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 3: Measure the recovery. In the all-ticket scorecard, 45 tickets carry both the first-contact resolution and repeat-contact flags. How should the team report repeat contact?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The flags can overlap. In this cohort 45 rows have both flags.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Use the separate repeat flag and inspect overlap.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>There were exactly 209 repeat contacts.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>All 441 customers avoided another contact.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Every repeat contact had an unresolved outcome.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>CX04 | Rank service issues</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 4: Rank service issues. Late updates have 16 repeat cases in 92 tickets. Missing items have 14 in 57. Which statement is correct?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>16 exceeds 14, while 14/57 exceeds 16/92.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Late updates have the higher rate and count.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Missing items have the higher count.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Late updates have more repeat cases, while missing items have a higher rate.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Both groups have the same repeat rate.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>CX05 | Stress the open workload</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 5: Stress the open workload. Under stable flow, arrivals rise 15% and mean elapsed time stays fixed. What happens to implied mean open volume?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>In L = λW the arrival rate alone changes.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Falls by 15%</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Rises by 15%</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Stays constant</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Rises by 30%</text>
+    </answer>
+  </question>
+</quiz>

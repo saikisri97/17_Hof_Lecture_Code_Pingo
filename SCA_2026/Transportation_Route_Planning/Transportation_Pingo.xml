@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>TR01 | Audit inputs</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 1: Audit inputs. What is the minimum capacity shortfall after removing one rigid truck?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Demand is 31 pallets and the remaining fleet can carry 22.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>4 pallets</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9 pallets</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>13 pallets</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>22 pallets</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>TR02 | Diagnose baseline</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 2: Diagnose baseline. Which constraint does the baseline B → A → C sequence violate?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>A starts at minute 60 with a latest start of minute 38.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Van capacity</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Depot return limit</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Latest service start at A</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Every stop must be served exactly once</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>TR03 | Optimize routes</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 3: Optimize routes. Why can the optimizer change both vehicle and stop order?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The search compares valid subsets and visit sequences by vehicle.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Each customer must be served once, and cost and feasibility depend on the assignment and route sequence.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>All customers have identical deadlines.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Only the largest truck can serve any stop.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The model ignores travel legs.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>TR04 | Verify the plan</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 4: Verify the plan. What does eight minutes of minimum customer slack mean on the nominal run?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Take the minimum of latest start minus planned service start.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>There is an eight-minute delay at every stop.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The depot must close earlier.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>All service times decrease by eight minutes.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>The tightest stop starts eight minutes before its deadline.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>TR05 | Stress the plan</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 5: Stress the plan. Why does D become late after a ten-minute departure delay?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Travel to D takes 28 minutes, so a minute-10 departure reaches it at minute 38.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>D exceeds truck capacity.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>D starts at minute 38 against a deadline of 36.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>D is missing from the plan.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The van’s rate increases.</text>
+    </answer>
+  </question>
+</quiz>
