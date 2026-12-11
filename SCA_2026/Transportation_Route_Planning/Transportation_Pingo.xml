@@ -5,26 +5,26 @@
       <text>TR01 | Audit inputs</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 1: Audit inputs. What is the minimum capacity shortfall after removing one rigid truck?</text>
+      <text>Guided Task 1: Audit the planning inputs. One rigid truck is unavailable. The van and remaining rigid can carry 22 pallets in the single dispatch wave. Demand is 31. What can dispatch conclude before trying any routes?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Demand is 31 pallets and the remaining fleet can carry 22.</text>
+      <text>31 − 22 = 9 is a lower bound. Orders travel whole, and the remaining routes must still meet windows.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>4 pallets</text>
+      <text>Sending exactly nine pallets to the contractor guarantees a feasible plan.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>9 pallets</text>
+      <text>At least nine pallets need external capacity. Whole-store orders and time windows may require more.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>13 pallets</text>
+      <text>A different visit order can remove the nine-pallet shortfall.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>22 pallets</text>
+      <text>Any nine pallets can be split off as long as each store receives its full order eventually.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -32,26 +32,26 @@
       <text>TR02 | Diagnose baseline</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 2: Diagnose baseline. Which constraint does the baseline B → A → C sequence violate?</text>
+      <text>Guided Task 2: Reconstruct the missed delivery. Trial change: B finishes unloading at 08:46. B → A takes 14 minutes. A agrees to open at 08:00 instead of 08:10 but keeps its 08:38 latest start. What happens to A on this route?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>A starts at minute 60 with a latest start of minute 38.</text>
+      <text>Arrival is 08:46 + 14 min = 09:00. A was already open before arrival, so moving its opening cannot recover time.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Van capacity</text>
+      <text>It starts at 08:50 because the opening moved ten minutes earlier.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Depot return limit</text>
+      <text>It starts at 08:38 because that is the last permitted start.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Latest service start at A</text>
+      <text>It starts at 09:00 and is still 22 minutes late.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Every stop must be served exactly once</text>
+      <text>It starts at 08:46 because A is already open when B finishes.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -59,26 +59,26 @@
       <text>TR03 | Optimize routes</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 3: Optimize routes. Why can the optimizer change both vehicle and stop order?</text>
+      <text>Guided Task 3: Construct candidate routes. For the same truck and stores, A → B → C and C → B → A each cost €158. The first meets all windows. The reverse order reaches A at 09:24 against an 08:38 deadline. Which rule should the route search use?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>The search compares valid subsets and visit sequences by vehicle.</text>
+      <text>Equal distance and cost do not make a late unloading start feasible. Every individual store window is a hard constraint.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Each customer must be served once, and cost and feasibility depend on the assignment and route sequence.</text>
+      <text>Discard the reverse order, then compare costs among the routes that meet every hard window.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>All customers have identical deadlines.</text>
+      <text>Retain both routes because they tie for minimum cost.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Only the largest truck can serve any stop.</text>
+      <text>Retain the reverse order if its total route duration fits the shift.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>The model ignores travel legs.</text>
+      <text>Average the two arrival times at A and check that average against its deadline.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -86,26 +86,26 @@
       <text>TR04 | Verify the plan</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 4: Verify the plan. What does eight minutes of minimum customer slack mean on the nominal run?</text>
+      <text>Guided Task 4: Verify the proposed routes. A proposed fleet plan is within every vehicle’s capacity, meets every listed time window and returns before 10:35. Its stop lists contain eight entries for eight stores. Which check is still needed before release?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Take the minimum of latest start minus planned service start.</text>
+      <text>Eight visits can include one store twice and leave another unserved. Coverage requires the correct eight IDs exactly once.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>There is an eight-minute delay at every stop.</text>
+      <text>Check that each vehicle uses all its pallet positions.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>The depot must close earlier.</text>
+      <text>Check that every route has the same minimum slack.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>All service times decrease by eight minutes.</text>
+      <text>Check that the average unloading start is before 10:35.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>The tightest stop starts eight minutes before its deadline.</text>
+      <text>Compare the stop IDs with the order list to detect a duplicate visit and an omitted store.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -113,26 +113,161 @@
       <text>TR05 | Stress the plan</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 5: Stress the plan. Why does D become late after a ten-minute departure delay?</text>
+      <text>Guided Task 5: Stress-test the same plan. A loading delay moves departure to 08:10. D has an 08:36 latest start and even the direct drive takes 28 minutes. Which intervention could preserve the original promise?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Travel to D takes 28 minutes, so a minute-10 departure reaches it at minute 38.</text>
+      <text>The earliest direct arrival is 08:38. Shorter unloading affects finish time, and changing later stops cannot recover the two minutes before D.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>D exceeds truck capacity.</text>
+      <text>Visit D first on the delayed truck.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>D starts at minute 38 against a deadline of 36.</text>
+      <text>Assign D to another vehicle or contractor confirmed able to start unloading by 08:36.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>D is missing from the plan.</text>
+      <text>Reduce D’s unloading duration by two minutes.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>The van’s rate increases.</text>
+      <text>Move a later stop to a different truck while keeping the same direct drive to D.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transportation C1 | Prove the capacity shortfall</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 1: Prove the capacity shortfall. With one rigid unavailable, the van and remaining rigid can carry 22 pallets. A planner offers to cover all 31 pallets by finding a shorter route. Under the one-wave rule, which response is justified?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Changing distance cannot increase vehicle capacity. The nine-pallet gap proves in-house infeasibility before any sequencing.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Approve if both vehicles return before 10:35.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Approve if every unloading window is met.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Require external capacity for at least nine pallets, then check whether whole orders fit.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Reject only if the total route distance exceeds the original plan.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transportation C2 | Find the least-cost outage plan</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 2: Find the least-cost outage plan. At 08:00 the least-cost feasible outage plan sends E, G and H to the contractor. They account for 11 pallets. Why can this be optimal when the capacity gap is nine?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Nine is a lower bound. Minimizing total cost over feasible assignments can select a combination above that bound.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Whole-store assignments, time windows and total cost determine the best feasible combination.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The contractor always requires an eleven-pallet minimum.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Outsourcing more pallets always reduces total dispatch cost.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The 11-pallet booking proves the fleet capacity calculation was incorrect.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transportation C3 | Find when the recovery plan changes</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 3: Find when the recovery plan changes. The outage plan changes at 08:09 and again at 08:15. D requires at least 28 minutes of driving and must start by 08:36; A requires at least 24 minutes and must start by 08:38. What explains both changes?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>At the latest safe departures, direct arrivals equal the deadlines. One minute later, even serving the stop first fails.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The store opening times move later with departure.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>D becomes unreachable at 08:08 and A at 08:14 because deadlines are exclusive.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The contractor price increases automatically every six minutes.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>After 08:08 even a direct trip misses D; after 08:14 even a direct trip misses A.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transportation C4 | Price a ten-minute service reserve</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 4: Price a ten-minute service reserve. With the full fleet, the €406 plan reaches D at 08:28 against an 08:36 deadline. Management requires ten minutes of slack at every in-house stop. Why does the €523 plan send D to the contractor?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The reserve tightens the latest start. The feasible contractor-supported policy costs €117 above the nominal plan.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The contractor adds ten minutes to all store deadlines.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>D would have to start by 08:26, two minutes before the earliest direct arrival.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The van lacks two pallets of capacity for D.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Shortening unloading at D by two minutes would make its start early enough.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Transportation C5 | Write the dispatch recommendation</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 5: Write the dispatch recommendation. One rigid is unavailable and departure is now 08:10. Dispatch has a €568 quote for the original 08:00 plan and a €569 revised plan. Which recommendation is defensible?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>D can no longer be served in-house on time. The €569 result assumes the contractor accepts the revised stops on the modeled terms.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Release the €568 plan because its quoted price is lower.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Pay €569 but keep the original E/G/H contractor booking.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Confirm D/E/F contractor availability, delivery windows and rates, then release the revised plan.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Use the €406 full-fleet plan because the delay is only ten minutes.</text>
     </answer>
   </question>
 </quiz>

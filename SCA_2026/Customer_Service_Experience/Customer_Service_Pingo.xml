@@ -5,26 +5,26 @@
       <text>CX01 | Audit the cohort</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 1: Audit the cohort. Which denominator is needed to estimate the share of deliveries that failed?</text>
+      <text>Guided Task 1: Audit the cohort. All 650 tickets have distinct order IDs. A manager reports that 114 of every 650 deliveries needed repeat contact because 114 ticket rows carry the repeat flag. Which analysis would support a delivery-level claim?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Every delivery exposed to the failure must enter the denominator.</text>
+      <text>Unique IDs prevent duplication within the file. They do not bring deliveries without a ticket into the denominator.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Tickets with a known outcome</text>
+      <text>Divide 114 by the number of tickets with a recorded closure.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Count unique customers among the 650 tickets.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>All eligible deliveries</text>
+      <text>Link repeat-contact evidence to all eligible delivered orders over the same period, including orders with no ticket.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Distinct support agents</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>Customers who opened a ticket</text>
+      <text>Count each ticket once because its order ID is unique in the ticket file.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -32,26 +32,26 @@
       <text>CX02 | Rebuild the timeline</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 2: Rebuild the timeline. A ticket was reported at 12:50, answered at 13:13 and closed at 14:41. How long did the customer wait for the first reply?</text>
+      <text>Guided Task 2: Rebuild the timeline. A ticket is reported at 12:50, first answered at 13:13 and closed at 14:41. A pilot sends the first reply at 12:55; closure and the remedy stay the same. What improvement can you report?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Subtract report time from first response time.</text>
+      <text>Both elapsed measures start at report time. Only the reply event moved; the timestamps provide no evidence of a change in active handling.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>58 minutes</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>88 minutes</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>111 minutes</text>
-    </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>23 minutes</text>
+      <text>First-reply time falls from 23 to 5 minutes. Report-to-closure time stays at 111 minutes.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Both first-reply and report-to-closure time fall by 18 minutes.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Closure time falls to 106 minutes because the clock starts at the new reply.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Agent handling time falls by 18 minutes because the customer waited less.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -59,26 +59,26 @@
       <text>CX03 | Measure the recovery</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 3: Measure the recovery. In the all-ticket scorecard, 45 tickets carry both the first-contact resolution and repeat-contact flags. How should the team report repeat contact?</text>
+      <text>Guided Task 3: Measure the recovery. The 15 unresolved tickets received replies in 21.53 minutes on average, against 26.67 across all tickets. Their mean effort was 4.20 versus 3.34 (higher means harder), and CSAT was 2.73 versus 3.33 (higher means happier). What should the service lead conclude?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>The flags can overlap. In this cohort 45 rows have both flags.</text>
+      <text>The three measures describe different aspects of recovery. The group comparison identifies cases to investigate and cannot establish the effect of reply speed.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Slower replies would improve satisfaction because this group received faster replies.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The lower reply time proves the unresolved cases received better overall service.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Exclude unresolved cases from the dashboard because their ratings concern the remedy.</text>
+    </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Use the separate repeat flag and inspect overlap.</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>There were exactly 209 repeat contacts.</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>All 441 customers avoided another contact.</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>Every repeat contact had an unresolved outcome.</text>
+      <text>Review these cases for barriers to a remedy. Faster average replies coexist with worse reported experience.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -86,26 +86,26 @@
       <text>CX04 | Rank service issues</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 4: Rank service issues. Late updates have 16 repeat cases in 92 tickets. Missing items have 14 in 57. Which statement is correct?</text>
+      <text>Guided Task 4: Rank service issues. Late updates had 16 repeat-flagged tickets among 92; missing items had 14 among 57. Suppose each pilot halves its own repeat risk, reaches every eligible ticket, and the same issue volumes recur. Which pilot prevents more repeat cases in expectation?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>16 exceeds 14, while 14/57 exceeds 16/92.</text>
+      <text>Under the stated assumptions, multiply eligible volume by baseline repeat risk and relative reduction. The ranking could change with different reach or effectiveness.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Late updates have the higher rate and count.</text>
-    </answer>
-    <answer fraction="0" format="moodle_auto_format">
-      <text>Missing items have the higher count.</text>
+      <text>Missing items, because 14/57 is the higher within-issue risk.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Late updates have more repeat cases, while missing items have a higher rate.</text>
+      <text>Late updates: halving 16 expected repeat cases prevents eight, compared with seven for missing items.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Both groups have the same repeat rate.</text>
+      <text>Both prevent the same number because each cuts risk by 50%.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Late updates: half of its 92 tickets means 46 repeats prevented.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -113,26 +113,161 @@
       <text>CX05 | Stress the open workload</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Task 5: Stress the open workload. Under stable flow, arrivals rise 15% and mean elapsed time stays fixed. What happens to implied mean open volume?</text>
+      <text>Guided Task 5: Stress the open workload. In a stable service operation arrivals rise by 15%. Management wants the same average number of open tickets. Under L = λW, what mean report-to-closure time would be required?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>In L = λW the arrival rate alone changes.</text>
+      <text>With fixed L, W must change inversely with λ. Multiplying 1.15 by 1/1.15 gives one. This is a required condition, not evidence that current staffing can deliver it.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Falls by 15%</text>
+      <text>Keep W unchanged because average open volume is held fixed.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Increase W by 15% to accommodate the extra arrivals.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Rises by 15%</text>
+      <text>Reduce W to the old W divided by 1.15, about 13% shorter.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Stays constant</text>
+      <text>Reduce W by exactly 15% so the two percentage changes cancel.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Customer_Service C1 | Choose a burden measure</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 1: Choose a burden measure. The lead wants to prioritize the issue most likely to require another contact once a ticket is opened. Late updates have 16 repeats among 92 tickets; missing items have 14 among 57. Which comparison fits that objective?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The unit of interest is a ticket within each issue group. Compare the two within-group rates, about 24.56% and 17.39%.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Select late updates because 16 is greater than 14.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Select missing items because 14/57 exceeds 16/92.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Rises by 30%</text>
+      <text>Divide both repeat counts by all 650 tickets and choose the larger share.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Select the issue with more total tickets because its repeat risk must be higher.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Customer_Service C2 | Compare reported experience</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 2: Compare reported experience. Missing items average 3.53 effort and 3.02 satisfaction; late updates average 3.28 and 3.45. Higher effort means more work. Three missing-item tickets are critical versus zero late updates. What should the analyst do next?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The ratings suggest greater friction for missing items. Different priority mixes complicate causal interpretation.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Conclude that warehouse handling caused the entire rating gap.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Treat higher effort as a better customer experience.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Compare only the three critical missing-item cases with all late updates.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Compare similar priorities and retain the group counts before attributing the gap to issue handling.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Customer_Service C3 | Check the response promise</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 3: Check the response promise. At a 30-minute first-reply target, 111 of the 149 candidate tickets qualify. At 20 minutes, 63 qualify. Both calculations use the same recorded replies. What changed?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The denominator stays 149 and the recorded response times stay fixed. Only the cutoff changes. A timely reply can still be followed by an incomplete remedy.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>The definition of a timely reply became stricter; the data show no change in actual service speed.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Forty-eight customers waited an additional ten minutes.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The number of eligible tickets fell from 111 to 63.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>All 63 tickets meeting the tighter target received a complete remedy.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Customer_Service C4 | Estimate pilot workload</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 4: Estimate pilot workload. The team can spare six agent-hours over a period like the sample. Assume one extra action of five minutes per eligible ticket and the same volumes. Which pilot fits the budget at full coverage?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The action applies to every eligible ticket. Compare total minutes with the 360-minute budget.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Both, because each action takes only five minutes.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Late updates only, because they account for more repeat cases.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Missing items only: 57 actions take 4.75 hours, while 92 late updates take 7.67 hours.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Both, because only the repeat-flagged tickets count as eligible.</text>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Customer_Service C5 | Design the pilot</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Challenge Task 5: Design the pilot. A pilot team wants to claim that a packing check reduces seven-day repeat contact. Which design would give the strongest evidence while tracking operational cost?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Comparable eligible groups and complete follow-up support a fair outcome comparison. Agent minutes measure the workload trade-off.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Compare pilot cases with all historical tickets regardless of issue or follow-up.</text>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Randomly assign eligible missing-item cases to pilot or usual care, allow seven days of follow-up in both groups, and record extra agent minutes.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Compare only pilot customers who return a positive satisfaction rating.</text>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Count fewer repeats in the first two days of the pilot than in the previous seven days.</text>
     </answer>
   </question>
 </quiz>
