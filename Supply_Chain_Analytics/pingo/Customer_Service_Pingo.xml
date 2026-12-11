@@ -1,30 +1,30 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <quiz>
   <question type="multichoice">
     <name>
       <text>CX01 | Audit the cohort</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Guided Task 1: Audit the cohort. All 650 tickets have distinct order IDs. A manager reports that 114 of every 650 deliveries needed repeat contact because 114 ticket rows carry the repeat flag. Which analysis would support a delivery-level claim?</text>
+      <text>Guided Task 1: Audit the cohort. The retailer has 57 missing-item reports in 650 tickets. What would let it estimate the share of delivered orders with a verified shortage?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Unique IDs prevent duplication within the file. They do not bring deliveries without a ticket into the denominator.</text>
+      <text>Deliveries without a ticket still belong in a delivery-level denominator. A separate shipment can explain a missing-item report.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Divide 114 by the number of tickets with a recorded closure.</text>
+      <text>Divide 57 by 650 because ticket IDs are unique.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Count unique customers among the 650 tickets.</text>
+      <text>Divide repeat contacts by the number of missing-item reports.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Link repeat-contact evidence to all eligible delivered orders over the same period, including orders with no ticket.</text>
+      <text>Link verified shortages to all eligible delivered orders over the same period.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Count each ticket once because its order ID is unique in the ticket file.</text>
+      <text>Divide missing-item reports by all service contacts marked resolved.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -32,26 +32,26 @@
       <text>CX02 | Rebuild the timeline</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Guided Task 2: Rebuild the timeline. A ticket is reported at 12:50, first answered at 13:13 and closed at 14:41. A pilot sends the first reply at 12:55; closure and the remedy stay the same. What improvement can you report?</text>
+      <text>Guided Task 2: Rebuild the timeline. The item was reported at 04:37, answered at 04:54 and closed at 07:49. Imagine the reply moves to 04:42 and closure stays at 07:49. What improved?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Both elapsed measures start at report time. Only the reply event moved; the timestamps provide no evidence of a change in active handling.</text>
+      <text>Both elapsed measures start at report. An earlier acknowledgement alone changes neither the recorded closure nor the evidence of a remedy.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="100" format="moodle_auto_format">
-      <text>First-reply time falls from 23 to 5 minutes. Report-to-closure time stays at 111 minutes.</text>
+      <text>First reply falls from 17 to 5 minutes; elapsed closure remains 192 minutes.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Both first-reply and report-to-closure time fall by 18 minutes.</text>
+      <text>The customer receives a remedy 12 minutes earlier.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Closure time falls to 106 minutes because the clock starts at the new reply.</text>
+      <text>Active handling falls from 111 to 99 minutes.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Agent handling time falls by 18 minutes because the customer waited less.</text>
+      <text>Elapsed closure falls to 187 minutes because it starts at the reply.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -59,26 +59,26 @@
       <text>CX03 | Measure the recovery</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Guided Task 3: Measure the recovery. The 15 unresolved tickets received replies in 21.53 minutes on average, against 26.67 across all tickets. Their mean effort was 4.20 versus 3.34 (higher means harder), and CSAT was 2.73 versus 3.33 (higher means happier). What should the service lead conclude?</text>
+      <text>Guided Task 3: Measure the recovery. The missing-item customer received a reply in 17 minutes, gave effort 5/7 and satisfaction 2/5, and contacted service again. Which measure should lead a pilot intended to reduce repeat contact?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>The three measures describe different aspects of recovery. The group comparison identifies cases to investigate and cannot establish the effect of reply speed.</text>
+      <text>The baseline is 14/57. The repeat flag measures whether another contact occurred; the other measures check what was traded for any reduction.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Slower replies would improve satisfaction because this group received faster replies.</text>
+      <text>Mean reply minutes, because the first reply met 30 minutes.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>The lower reply time proves the unresolved cases received better overall service.</text>
+      <text>Recorded closures, because they capture all later contacts.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Exclude unresolved cases from the dashboard because their ratings concern the remedy.</text>
+      <text>Mean satisfaction divided by mean effort.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Review these cases for barriers to a remedy. Faster average replies coexist with worse reported experience.</text>
+      <text>Repeat-flagged tickets per eligible missing-item ticket, alongside timely replies and recorded remedies.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -86,26 +86,26 @@
       <text>CX04 | Rank service issues</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Guided Task 4: Rank service issues. Late updates had 16 repeat-flagged tickets among 92; missing items had 14 among 57. Suppose each pilot halves its own repeat risk, reaches every eligible ticket, and the same issue volumes recur. Which pilot prevents more repeat cases in expectation?</text>
+      <text>Guided Task 4: Rank service issues. Dispatch has 16 repeat cases in 92 late updates. Warehouse has 14 in 57 missing-item reports. Which interpretation belongs in the guided diagnosis?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Under the stated assumptions, multiply eligible volume by baseline repeat risk and relative reduction. The ranking could change with different reach or effectiveness.</text>
+      <text>16 exceeds 14, while 14/57 exceeds 16/92. Choosing a pilot also requires coverage, cost and an assumption about effectiveness.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Missing items, because 14/57 is the higher within-issue risk.</text>
+      <text>Warehouse leads on both measures because 57 is smaller.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Late updates: halving 16 expected repeat cases prevents eight, compared with seven for missing items.</text>
+      <text>Dispatch leads on count; warehouse leads on within-queue risk.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Both prevent the same number because each cuts risk by 50%.</text>
+      <text>Dispatch leads on both measures because 16 is larger.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Late updates: half of its 92 tickets means 46 repeats prevented.</text>
+      <text>The difference proves the warehouse check will be more effective.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -140,26 +140,26 @@
       <text>Customer_Service C1 | Choose a burden measure</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Challenge Task 1: Choose a burden measure. The lead wants to prioritize the issue most likely to require another contact once a ticket is opened. Late updates have 16 repeats among 92 tickets; missing items have 14 among 57. Which comparison fits that objective?</text>
+      <text>Challenge Task 1: Choose a burden measure. The objective changes from reducing within-queue risk to preventing the largest number of repeat cases. If both pilots reach every eligible case and halve repeat risk, which proposal now has the stronger forecast?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>The unit of interest is a ticket within each issue group. Compare the two within-group rates, about 24.56% and 17.39%.</text>
+      <text>With full coverage, half of 16 repeat cases is eight and half of 14 is seven. The six-hour constraint in task 4 requires a new coverage calculation.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Select late updates because 16 is greater than 14.</text>
+      <text>Warehouse, because 24.56% is the higher baseline rate.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Select missing items because 14/57 exceeds 16/92.</text>
+      <text>Dispatch, with eight expected cases prevented compared with seven for warehouse.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Divide both repeat counts by all 650 tickets and choose the larger share.</text>
+      <text>Either pilot, because each halves the baseline risk.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Select the issue with more total tickets because its repeat risk must be higher.</text>
+      <text>Warehouse, because its queue contains fewer eligible cases.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -167,26 +167,26 @@
       <text>Customer_Service C2 | Compare reported experience</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Challenge Task 2: Compare reported experience. Missing items average 3.53 effort and 3.02 satisfaction; late updates average 3.28 and 3.45. Higher effort means more work. Three missing-item tickets are critical versus zero late updates. What should the analyst do next?</text>
+      <text>Challenge Task 2: Compare reported experience. Missing-item customers report greater effort and lower satisfaction. Before treating this as evidence of a packing error, what should the analyst do?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>The ratings suggest greater friction for missing items. Different priority mixes complicate causal interpretation.</text>
+      <text>Amazon’s public workflow illustrates why an item can travel separately. Ticket ratings describe experience; fulfilment records can distinguish the explanations.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Conclude that warehouse handling caused the entire rating gap.</text>
+      <text>Classify every resolved ticket as a correctly packed parcel.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Treat higher effort as a better customer experience.</text>
+      <text>Use satisfaction below 3 as proof an item was omitted.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Compare only the three critical missing-item cases with all late updates.</text>
+      <text>Treat faster replies as evidence the item shipped separately.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Compare similar priorities and retain the group counts before attributing the gap to issue handling.</text>
+      <text>Check order-line shipment allocation, tracking and pack records; compare ratings within similar priorities.</text>
     </answer>
   </question>
   <question type="multichoice">
@@ -248,26 +248,26 @@
       <text>Customer_Service C5 | Design the pilot</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Challenge Task 5: Design the pilot. A pilot team wants to claim that a packing check reduces seven-day repeat contact. Which design would give the strongest evidence while tracking operational cost?</text>
+      <text>Challenge Task 5: Design the pilot. Assume representative coverage and 25% lower repeat risk among reached tickets. Warehouse checks all 57 (14 baseline repeats). Dispatch checks 72 of 92 (16 repeats), or all 92 at three minutes each. Which funding argument holds?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
-      <text>Comparable eligible groups and complete follow-up support a fair outcome comparison. Agent minutes measure the workload trade-off.</text>
+      <text>Expected repeats avoided = reached tickets × baseline repeat risk × assumed relative reduction. These are forecasts. Log same-issue contacts and staff minutes in both trial arms.</text>
     </generalfeedback>
     <defaultgrade>1</defaultgrade>
     <single>true</single>
     <shuffleanswers>true</shuffleanswers>
     <answernumbering>abc</answernumbering>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Compare pilot cases with all historical tickets regardless of issue or follow-up.</text>
+      <text>Warehouse always wins because its repeat rate is higher.</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>Randomly assign eligible missing-item cases to pilot or usual care, allow seven days of follow-up in both groups, and record extra agent minutes.</text>
+      <text>Warehouse leads 3.50 to 3.13 at five minutes; three-minute dispatch reaches 4.00. Test the chosen pilot against usual care with equal seven-day follow-up.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Compare only pilot customers who return a positive satisfaction rating.</text>
+      <text>Dispatch always prevents 16 repeats because all flagged cases are avoidable.</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
-      <text>Count fewer repeats in the first two days of the pilot than in the previous seven days.</text>
+      <text>Warehouse already prevented 3.50 repeats, so the trial needs no comparison group.</text>
     </answer>
   </question>
 </quiz>
