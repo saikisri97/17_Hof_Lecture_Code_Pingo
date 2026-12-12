@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <quiz>
   <question type="multichoice">
     <name>
@@ -113,7 +113,7 @@
       <text>Guided 5 · Recommend a trial</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Guided 5 · Recommend a trial. The warehouse trial aims to reach the largest number of tickets historically requiring follow-up. Which proposal fits?</text>
+      <text>Guided 5 · Recommend a trial. For this proposed trial, use seven days after report to measure repeat contact. The warehouse trial aims to reach the largest number of tickets historically requiring follow-up. Which proposal fits?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
       <text>High leads on repeat volume. Comparable eligible groups and equal follow-up can test whether verification helps.</text>
@@ -180,7 +180,7 @@
       <text>A delivery appointment was confirmed within 23 minutes</text>
     </answer>
     <answer fraction="100" format="moodle_auto_format">
-      <text>A reply met the 30-minute threshold, but the record shows unresolved status and another contact</text>
+      <text>A reply took 23 minutes, but the record shows unresolved status and another contact</text>
     </answer>
     <answer fraction="0" format="moodle_auto_format">
       <text>Closure proves the issue was resolved</text>
@@ -194,7 +194,7 @@
       <text>Challenge 3 · Calculate the scorecard</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Challenge 3 · Calculate the scorecard. At 30 minutes 71 of 92 late-status tickets qualify as timely. At 20 minutes 38 qualify. What changed?</text>
+      <text>Challenge 3 · Calculate the scorecard. Using an illustrative 30-minute cutoff 71 of 92 late-status tickets qualify as timely. At 20 minutes 38 qualify. What changed?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
       <text>Changing the threshold does not change timestamps, repeat flags or outcomes.</text>
@@ -248,7 +248,7 @@
       <text>Challenge 5 · Recommend a trial</text>
     </name>
     <questiontext format="moodle_auto_format">
-      <text>Challenge 5 · Recommend a trial. Which evidence would best support expanding a verified appointment update for Low-priority tickets?</text>
+      <text>Challenge 5 · Recommend a trial. For this proposed trial, use seven days after report to measure repeat contact. Which evidence would best support expanding a verified appointment update for Low-priority tickets?</text>
     </questiontext>
     <generalfeedback format="moodle_auto_format">
       <text>Compare eligible cases within the selected group over equal follow-up. Use the same outcome definition in both arms.</text>

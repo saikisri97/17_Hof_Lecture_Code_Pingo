@@ -44,7 +44,7 @@ There are no eligible Critical tickets in this population. A zero denominator ca
 
 ### 7. Read the customer timeline
 
-**B. A reply met the 30-minute threshold, but the record shows unresolved status and another contact**
+**B. A reply took 23 minutes, but the record shows unresolved status and another contact**
 
 Reply timeliness, resolution status and repeat contact answer different questions.
 
