@@ -1,67 +1,67 @@
-# Customer Service · Pingo answer key
+# Repeat contact · Pingo answer key
 
-Letters follow XML file order. Pingo can shuffle the options.
+Options follow XML order.
 
-## Guided diagnosis
+## Guided
 
-### 1. Audit the cohort
+### 1. Define the population
 
-**C · Link verified shortages to all eligible delivered orders over the same period.**
+**B. All eligible delivered orders and verified shortages**
 
-Deliveries without a ticket still belong in a delivery-level denominator. A separate shipment can explain a missing-item report.
+Orders without a ticket also belong in the denominator of a delivery-level measure.
 
-### 2. Rebuild the timeline
+### 2. Read the customer timeline
 
-**A · First reply falls from 17 to 5 minutes; elapsed closure remains 192 minutes.**
+**C. 04:54 minus 04:37**
 
-Both elapsed measures start at report. An earlier acknowledgement alone changes neither the recorded closure nor the evidence of a remedy.
+Measure from report to first reply: 17 minutes. Closure occurred 192 minutes after report.
 
-### 3. Measure the recovery
+### 3. Calculate the scorecard
 
-**D · Repeat-flagged tickets per eligible missing-item ticket, alongside timely replies and recorded remedies.**
+**B. 24.56% of missing-item tickets had a recorded repeat contact**
 
-The baseline is 14/57. The repeat flag measures whether another contact occurred; the other measures check what was traded for any reduction.
+Each flagged ticket contributes once, regardless of how many subsequent contacts occurred.
 
-### 4. Rank service issues
+### 4. Compare priority groups
 
-**B · Dispatch leads on count; warehouse leads on within-queue risk.**
+**D. High on count and Critical on rate**
 
-16 exceeds 14, while 14/57 exceeds 16/92. Choosing a pilot also requires coverage, cost and an assumption about effectiveness.
+Five exceeds two, while two thirds exceeds five seventeenths. The Critical denominator is small.
 
-### 5. Stress the open workload
+### 5. Recommend a trial
 
-**C · Reduce W to the old W divided by 1.15, about 13% shorter.**
+**A. Trial High priority and compare seven-day repeat contact with usual care among eligible High tickets**
 
-With fixed L, W must change inversely with λ. Multiplying 1.15 by 1/1.15 gives one. This is a required condition, not evidence that current staffing can deliver it.
+High leads on repeat volume. Comparable eligible groups and equal follow-up can test whether verification helps.
 
-## Warehouse versus dispatch challenge
+## Challenge
 
-### 6. Choose a burden measure
+### 6. Define the population
 
-**B · Dispatch, with eight expected cases prevented compared with seven for warehouse.**
+**C. Report that no rate can be estimated for Critical in this extract**
 
-With full coverage, half of 16 repeat cases is eight and half of 14 is seven. The six-hour constraint in task 4 requires a new coverage calculation.
+There are no eligible Critical tickets in this population. A zero denominator cannot support a rate.
 
-### 7. Compare reported experience
+### 7. Read the customer timeline
 
-**D · Check order-line shipment allocation, tracking and pack records; compare ratings within similar priorities.**
+**B. A reply met the 30-minute threshold, but the record shows unresolved status and another contact**
 
-Amazon’s public workflow illustrates why an item can travel separately. Ticket ratings describe experience; fulfilment records can distinguish the explanations.
+Reply timeliness, resolution status and repeat contact answer different questions.
 
-### 8. Check the response promise
+### 8. Calculate the scorecard
 
-**A · The definition of a timely reply became stricter; the data show no change in actual service speed.**
+**D. Only the classification of the same recorded replies changed**
 
-The denominator stays 149 and the recorded response times stay fixed. Only the cutoff changes. A timely reply can still be followed by an incomplete remedy.
+Changing the threshold does not change timestamps, repeat flags or outcomes.
 
-### 9. Estimate pilot workload
+### 9. Compare priority groups
 
-**C · Missing items only: 57 actions take 4.75 hours, while 92 late updates take 7.67 hours.**
+**A. Low leads narrowly on observed rate and also leads on count**
 
-The action applies to every eligible ticket. Compare total minutes with the 360-minute budget.
+Low is at 18.42% and Medium at 17.65%. The observed gap is small.
 
-### 10. Design the pilot
+### 10. Recommend a trial
 
-**B · Warehouse leads 3.50 to 3.13 at five minutes; three-minute dispatch reaches 4.00. Test the chosen pilot against usual care with equal seven-day follow-up.**
+**C. Lower seven-day repeat risk against comparable usual-care Low tickets, with timely replies and remedies monitored**
 
-Expected repeats avoided = reached tickets × baseline repeat risk × assumed relative reduction. These are forecasts. Log same-issue contacts and staff minutes in both trial arms.
+Compare eligible cases within the selected group over equal follow-up. Use the same outcome definition in both arms.
