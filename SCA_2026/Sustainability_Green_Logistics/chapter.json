@@ -1,0 +1,167 @@
+{
+  "revision": "2026-12-18",
+  "title": "Sustainability & Green Logistics",
+  "planned_minutes": 50,
+  "session_minutes": 120,
+  "no_challenge": true,
+  "class_slides": 23,
+  "student_slides": 21,
+  "optional_appendices": 2,
+  "slides": [
+    {
+      "number": 1,
+      "source_combined_slide": 1,
+      "kind": "cover",
+      "title": "Sustainability & Green Logistics"
+    },
+    {
+      "number": 2,
+      "source_combined_slide": 2,
+      "kind": "overview",
+      "title": "Course Overview"
+    },
+    {
+      "number": 3,
+      "source_combined_slide": 3,
+      "kind": "body",
+      "title": "From delivery commitments to environmental decisions"
+    },
+    {
+      "number": 4,
+      "source_combined_slide": 4,
+      "kind": "body",
+      "title": "One order, two questions: impact and delivery cost"
+    },
+    {
+      "number": 5,
+      "source_combined_slide": 5,
+      "kind": "body",
+      "title": "Reporting scope and physical emissions are different"
+    },
+    {
+      "number": 6,
+      "source_combined_slide": 6,
+      "kind": "body",
+      "title": "The factor connects fuel use to estimated emissions"
+    },
+    {
+      "number": 7,
+      "source_combined_slide": 7,
+      "kind": "body",
+      "title": "Four plans deliver the same 1,000-carton order"
+    },
+    {
+      "number": 8,
+      "source_combined_slide": 8,
+      "kind": "body",
+      "title": "First compare the emissions of the four plans"
+    },
+    {
+      "number": 9,
+      "source_combined_slide": 9,
+      "kind": "body",
+      "title": "Then add the cost of the extra time goods are owned"
+    },
+    {
+      "number": 10,
+      "source_combined_slide": 10,
+      "kind": "body",
+      "title": "B saves 80 kg: what does that reduction cost?"
+    },
+    {
+      "number": 11,
+      "source_combined_slide": 11,
+      "kind": "body",
+      "title": "A hard emissions limit determines which plans qualify"
+    },
+    {
+      "number": 12,
+      "source_combined_slide": 12,
+      "kind": "body",
+      "title": "An internal carbon price changes the choice from A to B"
+    },
+    {
+      "number": 13,
+      "source_combined_slide": 13,
+      "kind": "body",
+      "title": "Check the evidence behind the lowest-emission claim"
+    },
+    {
+      "number": 14,
+      "source_combined_slide": null,
+      "kind": "body",
+      "title": "Use the notebook to audit, screen and select"
+    },
+    {
+      "number": 15,
+      "source_combined_slide": 14,
+      "kind": "hands_on",
+      "title": "Hands On - What To Do?"
+    },
+    {
+      "number": 16,
+      "source_combined_slide": 15,
+      "kind": "significance",
+      "title": "Significance of Tasks with solutions."
+    },
+    {
+      "number": 17,
+      "source_combined_slide": 16,
+      "kind": "solution",
+      "title": "Solutions: compare emissions with the decision cost"
+    },
+    {
+      "number": 18,
+      "source_combined_slide": 17,
+      "kind": "body",
+      "title": "Explain the recommendation and its limits"
+    },
+    {
+      "number": 19,
+      "source_combined_slide": 36,
+      "kind": "pingo",
+      "title": "Wrap Up - Pingo"
+    },
+    {
+      "number": 20,
+      "source_combined_slide": 38,
+      "kind": "body",
+      "title": "Sustainability & Green Logistics: key conclusions"
+    },
+    {
+      "number": 21,
+      "source_combined_slide": 39,
+      "kind": "closing",
+      "title": "Closing / contact"
+    },
+    {
+      "number": 22,
+      "source_combined_slide": 40,
+      "kind": "appendix",
+      "title": "Appendix: the four-plan decision model"
+    },
+    {
+      "number": 23,
+      "source_combined_slide": 41,
+      "kind": "appendix",
+      "title": "Appendix: budget margin under uncertain fuel use"
+    }
+  ],
+  "student_excludes_class_slides": [
+    17,
+    19
+  ],
+  "class_pptx": "/Users/gollapsi/Documents/SCM slides/outputs/Final_Two_Chapter_Session/Sustainability_Green_Logistics/Sustainability_Class.pptx",
+  "student_pptx": "/Users/gollapsi/Documents/SCM slides/outputs/Final_Two_Chapter_Session/Sustainability_Green_Logistics/Sustainability_Student.pptx",
+  "activity": "/Users/gollapsi/Documents/SCM slides/outputs/Final_Two_Chapter_Session/Sustainability_Green_Logistics/Sustainability_Student.ipynb",
+  "status": "ready_for_review",
+  "links": "blank pending lecturer review/publication",
+  "measurement_explanation_revision": "2026-12-18; visible purpose, inputs, calculation and interpretation; rates/factors identified as assumptions",
+  "class_number_provenance_revision": "2026-12-18; hypothetical inputs, sources of derived values, units and purpose explained",
+  "installed_locations": {
+    "lecture_folder": "/Users/gollapsi/Documents/Slides and Contract Hof/Slides/Class Sessions 2026/10_Sustainability_Green_Logistics",
+    "code_folder": "/Users/gollapsi/Documents/17_Hof_Lecture_Code_Pingo/SCA_2026/Sustainability_Green_Logistics",
+    "class_pptx": "/Users/gollapsi/Documents/Slides and Contract Hof/Slides/Class Sessions 2026/10_Sustainability_Green_Logistics/Sustainability_Class.pptx",
+    "teaching_script": "/Users/gollapsi/Documents/Slides and Contract Hof/Slides/Class Sessions 2026/10_Sustainability_Green_Logistics/Teaching_Script.md"
+  }
+}

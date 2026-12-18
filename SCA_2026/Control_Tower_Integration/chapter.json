@@ -1,0 +1,181 @@
+{
+  "revision": "2026-12-18",
+  "title": "Control Tower & Integration",
+  "planned_minutes": 65,
+  "session_minutes": 120,
+  "no_challenge": true,
+  "class_slides": 25,
+  "student_slides": 21,
+  "optional_appendices": 1,
+  "slides": [
+    {
+      "number": 1,
+      "source_combined_slide": 1,
+      "kind": "cover",
+      "title": "Control Tower & Integration"
+    },
+    {
+      "number": 2,
+      "source_combined_slide": 2,
+      "kind": "overview",
+      "title": "Course Overview"
+    },
+    {
+      "number": 3,
+      "source_combined_slide": 3,
+      "kind": "body",
+      "title": "From an agreed plan to coordinated execution"
+    },
+    {
+      "number": 4,
+      "source_combined_slide": 19,
+      "kind": "body",
+      "title": "A control tower needs a decision and an owner"
+    },
+    {
+      "number": 5,
+      "source_combined_slide": 20,
+      "kind": "body",
+      "title": "Connect records at compatible levels of detail"
+    },
+    {
+      "number": 6,
+      "source_combined_slide": 21,
+      "kind": "body",
+      "title": "Customer purchases and replenishment orders diverge"
+    },
+    {
+      "number": 7,
+      "source_combined_slide": 22,
+      "kind": "body",
+      "title": "The weekly replay and its starting conditions"
+    },
+    {
+      "number": 8,
+      "source_combined_slide": 23,
+      "kind": "body",
+      "title": "Start with the retailer: why does demand 12 create order 18?"
+    },
+    {
+      "number": 9,
+      "source_combined_slide": 24,
+      "kind": "body",
+      "title": "The retailer\u2019s correction becomes demand upstream"
+    },
+    {
+      "number": 10,
+      "source_combined_slide": 25,
+      "kind": "body",
+      "title": "How the bullwhip ratio measures order variation"
+    },
+    {
+      "number": 11,
+      "source_combined_slide": 26,
+      "kind": "body",
+      "title": "Price the stock and shortages created by the response"
+    },
+    {
+      "number": 12,
+      "source_combined_slide": 27,
+      "kind": "body",
+      "title": "Shared demand and slower corrections address different causes"
+    },
+    {
+      "number": 13,
+      "source_combined_slide": 28,
+      "kind": "body",
+      "title": "Use the HTML exercise as a planning review"
+    },
+    {
+      "number": 14,
+      "source_combined_slide": 29,
+      "kind": "hands_on",
+      "title": "Hands On - What To Do?"
+    },
+    {
+      "number": 15,
+      "source_combined_slide": 30,
+      "kind": "significance",
+      "title": "Significance of Tasks with solutions."
+    },
+    {
+      "number": 16,
+      "source_combined_slide": 31,
+      "kind": "solution",
+      "title": "Solutions: trace amplification without hiding demand"
+    },
+    {
+      "number": 17,
+      "source_combined_slide": 32,
+      "kind": "solution",
+      "title": "Solutions: explain the extra \u20ac37.80 over the full replay"
+    },
+    {
+      "number": 18,
+      "source_combined_slide": 33,
+      "kind": "solution",
+      "title": "Solutions: compare service and terminal states"
+    },
+    {
+      "number": 19,
+      "source_combined_slide": 34,
+      "kind": "body",
+      "title": "Turn an order alert into a coordinated response"
+    },
+    {
+      "number": 20,
+      "source_combined_slide": 35,
+      "kind": "body",
+      "title": "Link the shared view to environmental consequences"
+    },
+    {
+      "number": 21,
+      "source_combined_slide": 36,
+      "kind": "pingo",
+      "title": "Wrap Up - Pingo"
+    },
+    {
+      "number": 22,
+      "source_combined_slide": 37,
+      "kind": "body",
+      "title": "Connect every function to the shared decision"
+    },
+    {
+      "number": 23,
+      "source_combined_slide": 38,
+      "kind": "body",
+      "title": "Control Tower & Integration: key conclusions"
+    },
+    {
+      "number": 24,
+      "source_combined_slide": 39,
+      "kind": "closing",
+      "title": "Closing / contact"
+    },
+    {
+      "number": 25,
+      "source_combined_slide": 42,
+      "kind": "appendix",
+      "title": "Appendix: reproduce the HTML bullwhip result"
+    }
+  ],
+  "student_excludes_class_slides": [
+    16,
+    17,
+    18,
+    21
+  ],
+  "class_pptx": "/Users/gollapsi/Documents/SCM slides/outputs/Final_Two_Chapter_Session/Control_Tower_Integration/Control_Tower_Class.pptx",
+  "student_pptx": "/Users/gollapsi/Documents/SCM slides/outputs/Final_Two_Chapter_Session/Control_Tower_Integration/Control_Tower_Student.pptx",
+  "activity": "/Users/gollapsi/Documents/SCM slides/outputs/Final_Two_Chapter_Session/Control_Tower_Integration/Control_Tower_Bullwhip.html",
+  "status": "ready_for_review",
+  "links": "blank pending lecturer review/publication",
+  "measurement_explanation_revision": "2026-12-18; visible purpose, inputs, calculation and interpretation; rates/factors identified as assumptions",
+  "class_number_provenance_revision": "2026-12-18; hypothetical inputs, sources of derived values, units and purpose explained",
+  "installed_locations": {
+    "lecture_folder": "/Users/gollapsi/Documents/Slides and Contract Hof/Slides/Class Sessions 2026/11_Control_Tower_Integration",
+    "code_folder": "/Users/gollapsi/Documents/17_Hof_Lecture_Code_Pingo/SCA_2026/Control_Tower_Integration",
+    "class_pptx": "/Users/gollapsi/Documents/Slides and Contract Hof/Slides/Class Sessions 2026/11_Control_Tower_Integration/Control_Tower_Class.pptx",
+    "teaching_script": "/Users/gollapsi/Documents/Slides and Contract Hof/Slides/Class Sessions 2026/11_Control_Tower_Integration/Teaching_Script.md"
+  }
+}

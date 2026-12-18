@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Sustainability 1: Audit the baseline</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 1: Audit the baseline. Plan B has a EUR 430 quote and EUR 10.96 extra holding cost. What is the correct included decision cost?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Add the carrier quote and additional holding cost; purchase value is a common cost base, not an added plan expense.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 430.00, because time in inventory has no cost.</text>
+      <feedback>
+        <text>Add the carrier quote and additional holding cost; purchase value is a common cost base, not an added plan expense.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>EUR 440.96.</text>
+      <feedback>
+        <text>Add the carrier quote and additional holding cost; purchase value is a common cost base, not an added plan expense.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 20,430.00, by adding the whole purchase value.</text>
+      <feedback>
+        <text>Add the carrier quote and additional holding cost; purchase value is a common cost base, not an added plan expense.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 10.96, because transport is excluded.</text>
+      <feedback>
+        <text>Add the carrier quote and additional holding cost; purchase value is a common cost base, not an added plan expense.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sustainability 2: Compare cost and emissions</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 2: Compare cost and emissions. Moving from A to B avoids 80.00 kg CO2e. The extra cost displays as EUR 40.96. Using the notebook full-precision records, what is the additional cost per tonne avoided?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Convert 80 kg to 0.08 tonnes before dividing. Retain full precision until displaying the ratio.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 0.51 per tonne CO2e.</text>
+      <feedback>
+        <text>Convert 80 kg to 0.08 tonnes before dividing. Retain full precision until displaying the ratio.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 40.96 per tonne CO2e.</text>
+      <feedback>
+        <text>Convert 80 kg to 0.08 tonnes before dividing. Retain full precision until displaying the ratio.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 3,276.71 per tonne CO2e.</text>
+      <feedback>
+        <text>Convert 80 kg to 0.08 tonnes before dividing. Retain full precision until displaying the ratio.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>EUR 511.99 per tonne CO2e.</text>
+      <feedback>
+        <text>Convert 80 kg to 0.08 tonnes before dividing. Retain full precision until displaying the ratio.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sustainability 3: Apply the service promise</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 3: Apply the service promise. Plan D has the lowest emissions at 128.00 kg but arrives on day 3. The promise is day 2. What should the planner do?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Service is a feasibility constraint, so a lower emission estimate does not waive it.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Reject D for this order, then compare the on-time alternatives.</text>
+      <feedback>
+        <text>Service is a feasibility constraint, so a lower emission estimate does not waive it.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Select D because a low emissions value overrides the promise.</text>
+      <feedback>
+        <text>Service is a feasibility constraint, so a lower emission estimate does not waive it.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Change the promise in the report without asking the customer.</text>
+      <feedback>
+        <text>Service is a feasibility constraint, so a lower emission estimate does not waive it.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Assume the arrival day is missing because the plan is attractive.</text>
+      <feedback>
+        <text>Service is a feasibility constraint, so a lower emission estimate does not waive it.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sustainability 4: Apply an emissions budget</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 4: Apply an emissions budget. At a 150 kg CO2e budget and a day-2 promise, A emits 320 kg, B 240 kg, C 160 kg and D 128 kg but arrives on day 3. Which result is valid?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>D fails service, C exceeds the emissions cap and A/B also exceed it. Obtain a new option or explicitly revise an authorised constraint.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Select D because it meets the emissions budget.</text>
+      <feedback>
+        <text>D fails service, C exceeds the emissions cap and A/B also exceed it. Obtain a new option or explicitly revise an authorised constraint.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Select C because it is close to the budget.</text>
+      <feedback>
+        <text>D fails service, C exceeds the emissions cap and A/B also exceed it. Obtain a new option or explicitly revise an authorised constraint.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>No candidate meets both limits.</text>
+      <feedback>
+        <text>D fails service, C exceeds the emissions cap and A/B also exceed it. Obtain a new option or explicitly revise an authorised constraint.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Select A because it is fastest.</text>
+      <feedback>
+        <text>D fails service, C exceeds the emissions cap and A/B also exceed it. Obtain a new option or explicitly revise an authorised constraint.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Sustainability 5: Compare a carbon price with a budget</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 5: Compare a carbon price with a budget. An internal EUR 600/tonne price selects B with 240.00 kg CO2e, while a hard 200 kg budget selects C. What follows?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The internal price changes the valuation score. It does not change physical emissions or constitute a tax/payment in this case.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The two approaches are equivalent by definition.</text>
+      <feedback>
+        <text>The internal price changes the valuation score. It does not change physical emissions or constitute a tax/payment in this case.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>The price ranks plans but does not enforce the 200 kg limit.</text>
+      <feedback>
+        <text>The internal price changes the valuation score. It does not change physical emissions or constitute a tax/payment in this case.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>B must physically emit less than 200 kg after applying the price.</text>
+      <feedback>
+        <text>The internal price changes the valuation score. It does not change physical emissions or constitute a tax/payment in this case.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The internal carbon charge changes the carrier invoice automatically.</text>
+      <feedback>
+        <text>The internal price changes the valuation score. It does not change physical emissions or constitute a tax/payment in this case.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

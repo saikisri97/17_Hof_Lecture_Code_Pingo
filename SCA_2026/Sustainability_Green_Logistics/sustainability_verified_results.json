@@ -1,0 +1,42 @@
+[
+  {
+    "plan": "A",
+    "fuel_l": 100,
+    "emissions_kg": 320.0,
+    "arrival_day": 1,
+    "quote_eur": 400,
+    "holding_eur": 0.0,
+    "decision_cost_eur": 400.0,
+    "score_600": 592.0
+  },
+  {
+    "plan": "B",
+    "fuel_l": 75,
+    "emissions_kg": 240.0,
+    "arrival_day": 2,
+    "quote_eur": 430,
+    "holding_eur": 10.95890410958904,
+    "decision_cost_eur": 440.958904109589,
+    "score_600": 584.958904109589
+  },
+  {
+    "plan": "C",
+    "fuel_l": 50,
+    "emissions_kg": 160.0,
+    "arrival_day": 2,
+    "quote_eur": 520,
+    "holding_eur": 10.95890410958904,
+    "decision_cost_eur": 530.9589041095891,
+    "score_600": 626.9589041095891
+  },
+  {
+    "plan": "D",
+    "fuel_l": 40,
+    "emissions_kg": 128.0,
+    "arrival_day": 3,
+    "quote_eur": 380,
+    "holding_eur": 21.91780821917808,
+    "decision_cost_eur": 401.9178082191781,
+    "score_600": 478.7178082191781
+  }
+]

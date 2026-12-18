@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>Control_Tower 1: Establish the steady baseline</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 1: Establish the steady baseline. A steady week ends with 20 cartons at each of three stages, no backlog and three positive orders. Rates are EUR 0.20/carton/week and EUR 5/order. What is the included chain cost?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Holding is 3*20*0.20 = EUR 12 and processing is 3*5 = EUR 15. Over 24 steady weeks: EUR 648.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 12.00 per week.</text>
+      <feedback>
+        <text>Holding is 3*20*0.20 = EUR 12 and processing is 3*5 = EUR 15. Over 24 steady weeks: EUR 648.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>EUR 27.00 per week.</text>
+      <feedback>
+        <text>Holding is 3*20*0.20 = EUR 12 and processing is 3*5 = EUR 15. Over 24 steady weeks: EUR 648.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 15.00 per week.</text>
+      <feedback>
+        <text>Holding is 3*20*0.20 = EUR 12 and processing is 3*5 = EUR 15. Over 24 steady weeks: EUR 648.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>EUR 60.00 per week.</text>
+      <feedback>
+        <text>Holding is 3*20*0.20 = EUR 12 and processing is 3*5 = EUR 15. Over 24 steady weeks: EUR 648.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Control_Tower 2: Trace the demand pulse</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 2: Trace the demand pulse. Customer demand reaches 12, but a later factory order reaches 106 under the local target rule. What does 106 represent?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The local rule repeatedly treats downstream stock-adjustment orders as demand. A factory order is not the final customer signal.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Actual customer purchases of 106 cartons that week.</text>
+      <feedback>
+        <text>The local rule repeatedly treats downstream stock-adjustment orders as demand. A factory order is not the final customer signal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>A measured transport emission estimate.</text>
+      <feedback>
+        <text>The local rule repeatedly treats downstream stock-adjustment orders as demand. A factory order is not the final customer signal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>A guaranteed optimal order quantity.</text>
+      <feedback>
+        <text>The local rule repeatedly treats downstream stock-adjustment orders as demand. A factory order is not the final customer signal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>An internal production order including stock and target adjustments.</text>
+      <feedback>
+        <text>The local rule repeatedly treats downstream stock-adjustment orders as demand. A factory order is not the final customer signal.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Control_Tower 3: Test order batching</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 3: Test order batching. Two-week batching costs EUR 867.00 with 72.36% immediate customer fill, versus local pulse EUR 685.80 with 100% fill. What should management conclude?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Compare holding, backlog and processing costs and customer fill. The same demand sequence does not imply the same internal order signal.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>Lower order-processing charges are outweighed by other included costs and worse service here.</text>
+      <feedback>
+        <text>Compare holding, backlog and processing costs and customer fill. The same demand sequence does not imply the same internal order signal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Batching improves every outcome.</text>
+      <feedback>
+        <text>Compare holding, backlog and processing costs and customer fill. The same demand sequence does not imply the same internal order signal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>A lower factory bullwhip ratio guarantees better customer service.</text>
+      <feedback>
+        <text>Compare holding, backlog and processing costs and customer fill. The same demand sequence does not imply the same internal order signal.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Customer demand changed between these scenarios.</text>
+      <feedback>
+        <text>Compare holding, backlog and processing costs and customer fill. The same demand sequence does not imply the same internal order signal.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Control_Tower 4: Test longer delivery time</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 4: Test longer delivery time. The four-week-lead-time run begins with a matching four-week initial pipeline. How should the result be described?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>The initial incoming supply changes to match the established lead time. Do not interpret it as a surprise disruption.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>An isolated unexpected two-week delay with an unchanged initial pipeline.</text>
+      <feedback>
+        <text>The initial incoming supply changes to match the established lead time. Do not interpret it as a surprise disruption.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>An experiment that changes customer demand.</text>
+      <feedback>
+        <text>The initial incoming supply changes to match the established lead time. Do not interpret it as a surprise disruption.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>A comparison of systems with different goods lead times and corresponding initial pipelines.</text>
+      <feedback>
+        <text>The initial incoming supply changes to match the established lead time. Do not interpret it as a surprise disruption.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>A proof that four weeks is optimal.</text>
+      <feedback>
+        <text>The initial incoming supply changes to match the established lead time. Do not interpret it as a surprise disruption.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Control_Tower 5: Separate information and coordination</text>
+    </name>
+    <questiontext format="moodle_auto_format">
+      <text>Task 5: Separate information and coordination. Shared-only costs EUR 648.00 with a factory bullwhip ratio of 16.24. Coordinated mode costs EUR 649.60 with ratio 2.25. Both fill 100%. Which conclusion fits?</text>
+    </questiontext>
+    <generalfeedback format="moodle_auto_format">
+      <text>Shared-only changes the information signal. Coordinated mode also changes forecast smoothing and target correction. Check the different outcomes rather than assuming a universal winner.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Coordination must minimise every measure simultaneously.</text>
+      <feedback>
+        <text>Shared-only changes the information signal. Coordinated mode also changes forecast smoothing and target correction. Check the different outcomes rather than assuming a universal winner.</text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>The smoother-order option is not the lowest included-cost option in this replay.</text>
+      <feedback>
+        <text>Shared-only changes the information signal. Coordinated mode also changes forecast smoothing and target correction. Check the different outcomes rather than assuming a universal winner.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>Visibility has no effect because coordinated mode costs more than shared-only.</text>
+      <feedback>
+        <text>Shared-only changes the information signal. Coordinated mode also changes forecast smoothing and target correction. Check the different outcomes rather than assuming a universal winner.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="moodle_auto_format">
+      <text>The ratio directly measures emissions avoided.</text>
+      <feedback>
+        <text>Shared-only changes the information signal. Coordinated mode also changes forecast smoothing and target correction. Check the different outcomes rather than assuming a universal winner.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>

@@ -1,0 +1,57 @@
+[
+  {
+    "chapter": "Sustainability & Green Logistics",
+    "task": 1,
+    "name": "Audit the baseline",
+    "hands_on_slide": 15,
+    "significance_slide": 16,
+    "activity": "notebook cells 3\u20135",
+    "pingo": "Sustainability Task 1",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Sustainability & Green Logistics",
+    "task": 2,
+    "name": "Compare cost and emissions",
+    "hands_on_slide": 15,
+    "significance_slide": 16,
+    "activity": "notebook cells 6\u20138",
+    "pingo": "Sustainability Task 2",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Sustainability & Green Logistics",
+    "task": 3,
+    "name": "Apply the service promise",
+    "hands_on_slide": 15,
+    "significance_slide": 16,
+    "activity": "notebook cells 9\u201311",
+    "pingo": "Sustainability Task 3",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Sustainability & Green Logistics",
+    "task": 4,
+    "name": "Apply an emissions budget",
+    "hands_on_slide": 15,
+    "significance_slide": 16,
+    "activity": "notebook cells 12\u201314",
+    "pingo": "Sustainability Task 4",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Sustainability & Green Logistics",
+    "task": 5,
+    "name": "Compare a carbon price with a budget",
+    "hands_on_slide": 15,
+    "significance_slide": 16,
+    "activity": "notebook cells 15\u201317",
+    "pingo": "Sustainability Task 5",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "chapter": "Control Tower & Integration",
+    "task": 1,
+    "name": "Establish the steady baseline",
+    "hands_on_slide": 14,
+    "significance_slide": 15,
+    "activity": "HTML experiment 1",
+    "pingo": "Control_Tower Task 1",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Control Tower & Integration",
+    "task": 2,
+    "name": "Trace the demand pulse",
+    "hands_on_slide": 14,
+    "significance_slide": 15,
+    "activity": "HTML experiment 2",
+    "pingo": "Control_Tower Task 2",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Control Tower & Integration",
+    "task": 3,
+    "name": "Test order batching",
+    "hands_on_slide": 14,
+    "significance_slide": 15,
+    "activity": "HTML experiment 3",
+    "pingo": "Control_Tower Task 3",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Control Tower & Integration",
+    "task": 4,
+    "name": "Test longer delivery time",
+    "hands_on_slide": 14,
+    "significance_slide": 15,
+    "activity": "HTML experiment 4",
+    "pingo": "Control_Tower Task 4",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  },
+  {
+    "chapter": "Control Tower & Integration",
+    "task": 5,
+    "name": "Separate information and coordination",
+    "hands_on_slide": 14,
+    "significance_slide": 15,
+    "activity": "HTML experiment 5",
+    "pingo": "Control_Tower Task 5",
+    "reviewed_on": "2026-12-18",
+    "review_evidence": "../Review_Task_Evidence_Map.json"
+  }
+]
